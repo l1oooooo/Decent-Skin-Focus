@@ -48,6 +48,12 @@ for (const profile of ["D-Flow", "80's Espresso"])
       await expect(selected).toHaveText(profile)
       await page.unroute("**/api/v1/workflow")
     }
+    // Measure saves after the initial disabled-to-ready transition settles.
+    const edit = page.getByRole("button", { name: "Edit profile", exact: true })
+    await expect(edit).toBeEnabled()
+    await expect
+      .poll(() => edit.evaluate((el) => el.getAnimations().length))
+      .toBe(0)
     await page.evaluate(() => {
       const nodes = [
         document.querySelector<HTMLElement>(".focus-profile-heading button")!,

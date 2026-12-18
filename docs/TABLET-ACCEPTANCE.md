@@ -1,5 +1,15 @@
 # Phase 9 — tablet acceptance
 
+## v0.3.10 Home artwork recheck — pending
+
+- Confirm Decent Focus 0.3.10 and record the Samsung WebView dimensions in
+  Settings → System and help.
+- While idle, select the five [mapped profiles](../src/skin/assets/README.md)
+  that are available. Check that each cover appears promptly with the approved
+  centered crop and an uninterrupted outline at all four corners.
+- Recheck after returning Home and after resume. Confirm the favorite labels
+  and All profiles button fit and no panel scrolls or shifts.
+
 ## v0.3.9 timeline recheck — pending
 
 - Confirm version 0.3.9 and record the embedded WebView dimensions.

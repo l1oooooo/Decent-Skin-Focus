@@ -1,21 +1,17 @@
 # Profile artwork
 
-Supplied by the user from Figma file `KZ1wUJFWkmaDoFZJqeQ2KR`, section
-[250:3663](https://www.figma.com/design/KZ1wUJFWkmaDoFZJqeQ2KR/Screen?node-id=250-3663).
-The five images are mapped in the supplied top-to-bottom order to the five favorites.
+The five JPEGs were supplied and approved for Focus 0.3.10 in the order below.
+Home uses the original 2944 × 1648 files with a centered cover crop. The image
+inherits the container's 8px radius so its inset outline follows all four corners.
 
-| Local file | Figma node | Favorite |
-| --- | --- | --- |
-| d-flow.jpg | 250:3661 | D-Flow |
-| 80s-espresso.jpg | 250:3656 | 80's Espresso |
-| easy-blooming.jpg | 250:3657 | Easy blooming |
-| rao-allonge.jpg | 250:3658 | Rao Allongé |
-| gentle-sweet.jpg | 250:3659 | Gentle & sweet |
+| Local file | Profile |
+| --- | --- |
+| d-flow.jpg | D-Flow |
+| 80s-espresso.jpg | 80's Espresso |
+| easy-blooming.jpg | Easy blooming |
+| rao-allonge.jpg | Rao Allongé |
+| gentle-sweet.jpg | Gentle & sweet |
 
-Downloaded original image fills through Figma design context. The asset URLs used
-`.png` names, but their contents are JPEG; local extensions match their actual
-format. Resized from 4000×4000 to 768×768 for the tablet; colors and artwork are
-unaltered. Originals are retained locally in the ignored
-`artifacts/monochrome-figma/source-images/`. The application imports only local
-assets. Used as decorative Cover artwork below the five profile favorites. Unknown
-profile names use the D-Flow cover; artwork is not recipe or machine data.
+The cover below the favorites follows the selected profile name, independent
+of slot order. Unrecognized names use the D-Flow cover. The images are bundled
+locally and have no effect on recipe data or profile identity.

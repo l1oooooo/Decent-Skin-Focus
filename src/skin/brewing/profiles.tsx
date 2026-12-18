@@ -76,10 +76,10 @@ export function CandidateProfiles({
           {image ? (
             <img
               src={image}
-              width={768}
-              height={768}
+              width={2944}
+              height={1648}
               alt=""
-              className="pointer-events-none absolute inset-0 h-full w-full object-cover outline-1 -outline-offset-1 outline-white/10 select-none"
+              className="pointer-events-none absolute inset-0 h-full w-full rounded-[inherit] object-cover outline-1 -outline-offset-1 outline-white/10 select-none"
             />
           ) : (
             <div

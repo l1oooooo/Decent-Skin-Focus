@@ -1,5 +1,32 @@
 # Focus release-candidate verification
 
+## 0.3.10 — Home artwork and rounded outlines
+
+This stable patch starts from v0.3.9 (`89e7711`). The Phase 6 prerelease
+remains separate. All five JPEGs match the approved originals byte for byte.
+The cover inherits the 8px container radius, keeping its inset outline visible
+around every corner. Recipe logic and layout remain unchanged.
+
+- A clean source snapshot excluded unrelated local demo files. TypeScript,
+  ESLint, 205 gateway tests and the production build passed. The brewing
+  audit passed 18 model tests and inspected 2,458 modules.
+- Four focused Playwright tests passed in local Chromium using the isolated
+  fixture and blocked-network release smoke test. The new cover test checked
+  all five profiles at 1340 × 800, 1007 × 601 and 800 × 480. It verified
+  image decoding, centered cover layout, radius, visibility and button height.
+  Screenshots were inspected. Nested static assets and both recipe-save
+  rendering cases passed. The full browser suite was not run.
+- The first D-Flow save audit sampled Edit profile during its initial
+  disabled-to-ready background transition. The test now waits for that
+  transition to settle before measuring saves. The four tests passed together
+  on rerun. Production timing and save assertions are unchanged.
+- `npm run package:skin` and `npm run verify:skin` passed. The 11-file ZIP
+  contains 4,069,597 bytes. Its SHA-256 is
+  `a167451fa39f74a21d679700289f70dda578b86a8e2be358e32d0cdf401469fb`.
+  Evidence is under `artifacts/release-artwork-0310/`.
+
+The [Samsung WebView recheck](TABLET-ACCEPTANCE.md) remains pending.
+
 ## 0.3.9 — thirty-five-second live timeline candidate
 
 Publication of the final 35s build was explicitly authorized on November 10,
